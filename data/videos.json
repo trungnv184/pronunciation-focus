@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-02T08:39:16Z",
+  "generatedAt": "2026-11-09T08:53:08Z",
   "source": "youtube-api",
   "channels": [
     {
@@ -52,6 +52,59 @@
     }
   ],
   "videos": [
+    {
+      "id": "uAyv6JJdsDE",
+      "channelId": "UCNfm92h83W2i2ijc5Xwp_IA",
+      "channelTitle": "Pronunciation with Emma",
+      "title": "3 Steps to Sound Fluent (linking, pausing, and rhythm)",
+      "description": "Do you have a high level of English and want to speak faster without tripping over sounds? Do you want to sound more fluent without speaking too fast and being misunderstood by other people? In this video, you'll learn how to use connected speech, British intonation and rhythm, and pausing to improve your spoken fluency and pronunciation. You'll begin to sound more natural in English and feel more confident when you speak.\n\n🎁 Download your FREE English Pronunciation Pack (everything you need t…",
+      "publishedAt": "2026-11-06T15:15:23Z",
+      "durationSec": 616,
+      "thumbnail": "https://i.ytimg.com/vi/uAyv6JJdsDE/mqdefault.jpg",
+      "tags": [
+        "sentence-stress",
+        "linking-connected-speech"
+      ],
+      "isShort": false
+    },
+    {
+      "id": "cQsfd2eeSqo",
+      "channelId": "UCNfm92h83W2i2ijc5Xwp_IA",
+      "channelTitle": "Pronunciation with Emma",
+      "title": "British English Vowel Practice: Can You Hear the Difference?",
+      "description": "",
+      "publishedAt": "2026-11-05T09:00:03Z",
+      "durationSec": 35,
+      "thumbnail": "https://i.ytimg.com/vi/cQsfd2eeSqo/mqdefault.jpg",
+      "tags": [
+        "minimal-pairs"
+      ],
+      "isShort": true
+    },
+    {
+      "id": "fvcxPSeXnYw",
+      "channelId": "UCahB7LAQTT0_97BDxIHVU5Q",
+      "channelTitle": "Phát Âm Hay",
+      "title": "Workshop 5 lỗi phát âm phổ biến của người Việt | Phát Âm Hay",
+      "description": "💡 Đừng bỏ lỡ cơ hội bứt phá phát âm! Nhận ngay bí kíp nắm vững nhịp điệu tiếng Anh từ Phát Âm Hay. 📥 Tải miễn phí Ebook và Video độc quyền tại: https://phatamhay.com/the-beat-of-english/\n-----------------------------------------\nPHÁT ÂM HAY - AMERICAN PRONUNCIATION\n\n1. Phát Âm Hay là ai?\n\nPhát Âm Hay là lớp học chuyên đào tạo Phát âm theo giọng Mỹ được sáng lập bởi cô Lê Thị Ngọc Diễm. Khóa học đầu tiên vào tháng 7/2014 với mô hình lớp học không vượt quá 8 người, tính tới nay Phát Âm Hay đã đ…",
+      "publishedAt": "2026-11-04T02:13:00Z",
+      "durationSec": 6803,
+      "thumbnail": "https://i.ytimg.com/vi/fvcxPSeXnYw/mqdefault.jpg",
+      "tags": [],
+      "isShort": false
+    },
+    {
+      "id": "pzdXsv2E7xo",
+      "channelId": "UCNfm92h83W2i2ijc5Xwp_IA",
+      "channelTitle": "Pronunciation with Emma",
+      "title": "British English for Spanish Speakers: 3 Accent Habits to Fix",
+      "description": "",
+      "publishedAt": "2026-11-02T11:00:15Z",
+      "durationSec": 66,
+      "thumbnail": "https://i.ytimg.com/vi/pzdXsv2E7xo/mqdefault.jpg",
+      "tags": [],
+      "isShort": true
+    },
     {
       "id": "Jds-pXM2jmE",
       "channelId": "UCNfm92h83W2i2ijc5Xwp_IA",
@@ -8534,23 +8587,6 @@
       "durationSec": 40,
       "thumbnail": "https://i.ytimg.com/vi/Hx6o_7LnQ84/mqdefault.jpg",
       "tags": [
-        "linking-connected-speech",
-        "intonation",
-        "ipa-basics"
-      ],
-      "isShort": true
-    },
-    {
-      "id": "l2PEajggFro",
-      "channelId": "UCahB7LAQTT0_97BDxIHVU5Q",
-      "channelTitle": "Phát Âm Hay",
-      "title": "Cách Phát Âm Nguyên Âm /æ/ và /e/ | PRONUNCIATION SERIES| Phát Âm Hay (Phần 2) #shorts",
-      "description": "CÁCH PHÁT ÂM NGUYÊN ÂM /e/ VÀ /æ/ (Phần 2)\nTiếp nối phần 1 chúng ta chỉ mới học được cách phát âm /æ/, sau đây chúng ta sẽ học âm /e/ nhé các bạn!\n-----------------------------------------\nPHÁT ÂM HAY - AMERICAN PRONUNCIATION\n\n1. Phát Âm Hay là ai?\n\nPhát Âm Hay là lớp học chuyên đào tạo Phát âm theo giọng Mỹ được sáng lập bởi cô Lê Thị Ngọc Diễm. Khóa học đầu tiên vào tháng 7/2014 với mô hình lớp học không vượt quá 8 người, tính tới nay Phát Âm Hay đã đào tạo hơn 1500 học viên với số lượng chủ…",
-      "publishedAt": "2023-09-15T04:00:21Z",
-      "durationSec": 53,
-      "thumbnail": "https://i.ytimg.com/vi/l2PEajggFro/mqdefault.jpg",
-      "tags": [
-        "ae-e",
         "linking-connected-speech",
         "intonation",
         "ipa-basics"
