@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:47:31Z",
+  "generatedAt": "2026-12-14T16:37:49Z",
   "source": "youtube-api",
   "channels": [
     {
@@ -52,6 +52,22 @@
     }
   ],
   "videos": [
+    {
+      "id": "0oGuvd-8mZY",
+      "channelId": "UCvn_XCl_mgQmt3sD753zdJA",
+      "channelTitle": "Rachel's English",
+      "title": "Why Americans Speak So Fast! | Learn English with FRIENDS (Christmas Special)",
+      "description": "Join my Academy today and start improving your American English accent:  https://tinyurl.com/academy-950 \n\nCan you understand fast spoken American English without subtitles? In this holiday Ben Franklin Exercise®, we analyze a classic scene from the Friends Christmas episode (\"The One with Christmas in Tulsa\")—word by word and sound by sound—so you can train your ear and master natural American pronunciation!\n\nLearn more: https://rachelsenglish.com/how-do-americans-speak-so-quickly-the-american…",
+      "publishedAt": "2026-12-08T14:01:59Z",
+      "durationSec": 2359,
+      "thumbnail": "https://i.ytimg.com/vi/0oGuvd-8mZY/mqdefault.jpg",
+      "tags": [
+        "r-l",
+        "linking-connected-speech",
+        "reductions"
+      ],
+      "isShort": false
+    },
     {
       "id": "r8YD-youNvQ",
       "channelId": "UCvn_XCl_mgQmt3sD753zdJA",
@@ -5207,20 +5223,6 @@
       "durationSec": 40,
       "thumbnail": "https://i.ytimg.com/vi/ioJtwdnL8r0/mqdefault.jpg",
       "tags": [],
-      "isShort": true
-    },
-    {
-      "id": "FA475jo-jSs",
-      "channelId": "UCvn_XCl_mgQmt3sD753zdJA",
-      "channelTitle": "Rachel's English",
-      "title": "Zoomed Flap T After R 🔎",
-      "description": "Join Rachel's Circle or Rachel's Superstars for awesome YouTube perks!\nhttps://www.youtube.com/channel/RachelsEnglish/join\nStudy in Rachel's online school to speak better, more confident English: https://www.RachelsEnglishAcademy.com\n\nGet your FREE Sounds of American English Cheat Sheet:  https://www.RachelsEnglish.com/cheat-sheet\n\nSUBSCRIBE!: http://bit.ly/RE_sub\n\nNew to Rachel's English?  Where to Start Playlist: \nhttps://www.youtube.com/playlist?list=PLrqHrGoMJdTRwaQFCCDp4G88yX5D3gOdP\n\nGet R…",
-      "publishedAt": "2024-08-17T12:00:25Z",
-      "durationSec": 42,
-      "thumbnail": "https://i.ytimg.com/vi/FA475jo-jSs/mqdefault.jpg",
-      "tags": [
-        "reductions"
-      ],
       "isShort": true
     },
     {
